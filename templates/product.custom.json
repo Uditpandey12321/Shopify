@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "main": {
+      "type": "product-hero",
+      "settings": {}
+    },
+    "benefits": {
+      "type": "product-benefits",
+      "settings": {}
+    },
+    "social": {
+      "type": "product-social-proof",
+      "settings": {}
+    },
+    "faq": {
+      "type": "product-faq",
+      "settings": {}
+    }
+  },
+  "order": ["main", "benefits", "social", "faq"]
+}

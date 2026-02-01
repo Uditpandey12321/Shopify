@@ -1,0 +1,3 @@
+.pdp-container{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 545px;gap:40px}
+.pdp-right{display:flex;flex-direction:column;gap:25px}
+.cta{height:56px;background:#000;color:#fff;border-radius:12px}

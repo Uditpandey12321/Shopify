@@ -1,0 +1,8 @@
+<div class="variant-packs">
+  {% for variant in product.variants %}
+    <label>
+      <input type="radio" name="variant" data-id="{{ variant.id }}">
+      {{ variant.title }} - {{ variant.price | money }}
+    </label>
+  {% endfor %}
+</div>

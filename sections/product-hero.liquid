@@ -1,0 +1,18 @@
+<form id="product-form">
+<section class="pdp-wrapper">
+  <div class="pdp-container">
+    <div class="pdp-left">
+      <img src="{{ product.featured_image | img_url: '900x' }}">
+    </div>
+    <div class="pdp-right">
+      <h1>{{ product.title }}</h1>
+      {% render 'purchase-type', product: product %}
+      {% render 'variant-packs', product: product %}
+      {% render 'delivery-frequency', product: product %}
+      <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+      <button class="cta">Add to Cart</button>
+      {% render 'trust-badges' %}
+    </div>
+  </div>
+</section>
+</form>

@@ -1,0 +1,12 @@
+{% if product.selling_plan_groups.size > 0 %}
+<div class="delivery-frequency">
+  {% for group in product.selling_plan_groups %}
+    {% for plan in group.selling_plans %}
+      <label>
+        <input type="radio" name="selling_plan" value="{{ plan.id }}" {% if forloop.first %}checked{% endif %}>
+        {{ plan.name }}
+      </label>
+    {% endfor %}
+  {% endfor %}
+</div>
+{% endif %}
